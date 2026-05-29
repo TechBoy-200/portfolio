@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 8s linear infinite;
+}
+@keyframes lightSweep {
+  0% {
+    left: -40%;
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    left: 120%;
+    opacity: 0;
+  }
+}
+
+.animate-light-sweep {
+  animation: lightSweep 3.5s ease-in-out infinite;
+}
+@keyframes sweep {
+  0% {
+    left: -50%;
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    left: 120%;
+    opacity: 0;
+  }
+}
+
+.animate-sweep {
+  animation: sweep 4s ease-in-out infinite;
+}
